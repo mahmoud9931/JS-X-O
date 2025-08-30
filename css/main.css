@@ -1,0 +1,31 @@
+.game{
+    width: 400px;
+    text-align: center;
+    color: white;
+    margin: auto;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 500;
+}
+.title{
+    background-color: rgb(147, 62, 226);
+    padding: 10px 0;
+    margin: 10px 0;
+    font-size: 30px;
+}
+span{
+    color: rgb(0 255 227);
+}
+.square{
+    width: 129px;
+    height: 129px;
+    background-color: rgb(147, 62, 226);
+    float: left;
+    margin: 2px;
+    font-size: 90px;
+}
+.square:hover{
+    background-color: rgb(57, 3, 112);
+    cursor: pointer;
+}
+
+
